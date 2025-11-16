@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number System Converter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🔢 Number System Converter</h1>
+        <p class="subtitle">Convert between Decimal, Binary, Octal, and Hexadecimal</p>
+
+        <form id="converterForm">
+            <div class="input-group">
+                <label for="inputNumber">Enter Number</label>
+                <input type="text" id="inputNumber" name="inputNumber" placeholder="e.g., 255, 1010, FF" required>
+                <div class="error" id="error">Invalid input for the selected number system</div>
+            </div>
+
+            <div class="input-group">
+                <label for="fromBase">From</label>
+                <select id="fromBase" name="fromBase">
+                    <option value="decimal">Decimal (Base 10)</option>
+                    <option value="binary">Binary (Base 2)</option>
+                    <option value="octal">Octal (Base 8)</option>
+                    <option value="hexadecimal">Hexadecimal (Base 16)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="toBase">To</label>
+                <select id="toBase" name="toBase">
+                    <option value="binary">Binary (Base 2)</option>
+                    <option value="decimal">Decimal (Base 10)</option>
+                    <option value="octal">Octal (Base 8)</option>
+                    <option value="hexadecimal">Hexadecimal (Base 16)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="convert-btn">Convert</button>
+        </form>
+
+        <div class="result-section" id="resultSection">
+            <div class="result-label">Result:</div>
+            <div class="result-value" id="resultValue">-</div>
+        </div>
+
+        <div class="info-box">
+            <h3>Quick Examples:</h3>
+            <ul>
+                <li>Decimal: 0-9 (e.g., 255)</li>
+                <li>Binary: 0-1 (e.g., 11111111)</li>
+                <li>Octal: 0-7 (e.g., 377)</li>
+                <li>Hexadecimal: 0-9, A-F (e.g., FF)</li>
+            </ul>
+        </div>
+
+        <div class="powered-by">
+            Powered by Python Flask Backend
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
