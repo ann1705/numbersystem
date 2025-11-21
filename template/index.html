@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Number System Converter</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
@@ -46,6 +46,14 @@
             <div class="result-value" id="resultValue">-</div>
         </div>
 
+        <div class="info-box small">
+            <div class="solution-section" id="solutionSection">
+                <div class="solution-label">Solution Breakdown:</div>
+
+                <div class="solution-content" id="solutionContent"></div>
+            </div>
+        </div>
+
         <div class="info-box">
             <h3>Quick Examples:</h3>
             <ul>
@@ -62,5 +70,6 @@
     </div>
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>
+
 </body>
 </html>

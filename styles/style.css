@@ -172,3 +172,88 @@ select {
     color: #999;
     font-size: 0.85em;
 }
+
+.solution-section {
+    margin-top: 20px;
+    padding: 18px;
+    background: linear-gradient(180deg, #f7fbfd 0%, #eaf4f8 100%);
+    border-left: 6px solid #667eea;
+    border-radius: 10px;
+    display: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.solution-label {
+    font-size: 1em;
+    font-weight: 700;
+    color: #667eea;
+    margin-bottom: 12px;
+}
+
+.solution-content {
+    font-family: "Courier New", monospace;
+    font-size: 0.95em;
+    color: #343a40;
+    white-space: pre-wrap;
+    line-height: 1.45;
+    background: transparent;
+}
+
+/* step box */
+.step {
+    margin-bottom: 12px;
+}
+
+/* small explanation toggle */
+.info-box.small {
+    margin-top: 12px;
+}
+
+.toggle-explanation {
+    cursor: pointer;
+    margin-bottom: 10px;
+    user-select: none;
+    font-size: 1em;
+    transition: color 0.3s ease;
+}
+
+.toggle-explanation:hover {
+    color: #764ba2;
+}
+
+.explanation-content {
+    display: none;
+    padding-top: 10px;
+    font-size: 0.9em;
+    line-height: 1.5em;
+}
+
+.explanation-content h4 {
+    margin-top: 10px;
+    color: #667eea;
+}
+
+.solution-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.solution-table th,
+.solution-table td {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-family: 'Courier New', monospace;
+}
+
+.solution-table th {
+    background: #667eea;
+    color: white;
+    font-weight: 600;
+}
+
+.solution-table td {
+    background: white;
+}
+
